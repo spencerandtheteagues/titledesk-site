@@ -115,7 +115,8 @@ h3{font-weight:600;color:var(--ink);letter-spacing:-.02em}
 .mini-workbook-row strong{background:#95af8f;color:#183927}.mini-workbook-head{font-size:.42rem;background:#bfcdb5;color:#41644e}
 .mini-workbook-tabs{display:flex;gap:8px;padding:6px 5px;font-size:.45rem;background:#b5c7ad}.mini-workbook-tabs b{color:#18402e;border-bottom:2px solid #407353}
 /* Existing functional forms and workbook, brought into the instrument palette. */
-.checker,.tool-frame,.sheet-frame,.ledger,.card,.calc,.twin{border-color:#3a5051;border-radius:3px;box-shadow:0 16px 36px #0003}
+.checker,.tool-frame,.sheet-frame,.ledger,.card,.calc,.twin,.econ-strip{border-color:#3a5051;border-radius:3px;box-shadow:0 16px 36px #0003}
+.econ-strip{background:#102124}.econ-val{color:#e7b281}.econ-kicker{color:#89a29b}.econ-note{color:#9bb0ad;font-size:.84rem}.econ-card p{font-size:.9rem}
 .checker{background:#101f21}.checker-in{background:#101f21}.check-result{background:#122528;border-color:#354c4d}
 input,select,textarea{background-color:#0b191b;border-color:#405657;color:var(--ink);border-radius:2px}
 .check-idle,.check-out{color:var(--muted)}.check-h{color:var(--ink)}
