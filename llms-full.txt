@@ -3,7 +3,7 @@
 > Canonical URL: https://desktop.title-desk.com/
 > Concise Index: https://desktop.title-desk.com/llms.txt
 > Parent Studio: The Harness Lab (https://theharnesslab.com/ · https://theharnesslab.dev/)
-> Founder & Contact: Spencer Teague · sales@theharnesslab.com · +1-325-763-8701
+> Founder & Contact: Spencer Teague · sales@theharnesslab.com · +1-607-364-7772
 
 ## 1. Executive Summary
 Title-Desk Agent (`https://desktop.title-desk.com/`) is commercial, local-first desktop software built by The Harness Lab for independent oil and gas landmen, title brokerages, E&P land departments, and mineral acquisition teams. Running natively on macOS, Windows, and Linux, Title-Desk Agent connects county-clerk record research, local PDF and multi-page TIFF optical character recognition (OCR), source-linked chain-of-title runsheets, exact rational fraction mineral ownership arithmetic, curative defect tracking, and client-format Excel workbook packaging inside an encrypted local workspace.
@@ -12,7 +12,7 @@ For teams that prefer zero-install browser runs billed per assignment or monthly
 
 ## 2. Supported Platforms & Release Integrity
 - **Linux**: v0.2.19 AppImage with published SHA-256 checksum and signed GitHub verification receipt.
-- **Windows**: v0.2.18 installer for Windows 10 and Windows 11 (x64) with published SHA-256 checksum.
+- **Windows**: v0.2.19 installer for Windows 10 and Windows 11 (x64) with published SHA-256 checksum.
 - **macOS**: v0.2.17 disk image for macOS 12+ (Apple silicon), signed with an Apple Developer ID, notarized by Apple, and stapled for offline first-launch verification.
 - **Automatic Updates**: Installed copies (v0.2.4+) check periodically, download signed updates in the background, and apply them on application exit while preserving local workspaces and seat activations.
 
@@ -21,7 +21,7 @@ For teams that prefer zero-install browser runs billed per assignment or monthly
 2. **Connected County-Record Research**:
    - **CountyRecords.com**: Automated county index search by abstract, party, and recording reference within user-configured purchase ceilings.
    - **CourthouseDirect**: Configured subscription viewing with saved working copies and view-allowance tracking.
-   - **TexasFile**: Free county index search by party name, abstract, or volume/page, plus exact page-priced PDF quotes within approved budgets across Linux (v0.2.19), Windows (v0.2.18), and macOS (v0.2.17).
+   - **TexasFile**: Free county index search by party name, abstract, or volume/page, plus exact page-priced PDF quotes within approved budgets across Linux (v0.2.19), Windows (v0.2.19), and macOS (v0.2.17).
    - **Existing Instrument Reuse**: Import already-owned PDFs/TIFFs with county and recording citations so Title-Desk reuses matching instruments instead of repurchasing them.
 3. **Local OCR & Guided Examination**:
    - Local PDF and multi-page TIFF OCR runs directly on the user's workstation at **$0 per-page OCR cost**.

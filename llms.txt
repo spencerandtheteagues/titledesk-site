@@ -5,7 +5,7 @@
 Title-Desk Agent (`https://desktop.title-desk.com/`) connects county-record research, local $0/page PDF and multi-page TIFF OCR, source-linked chain-of-title runsheets, exact rational fraction mineral ownership arithmetic, curative tracking, and client-format Excel workbooks in an encrypted workspace on the landman's computer.
 
 ## Key Facts
-- **Platforms & Current Releases**: Linux v0.2.19 (AppImage with signed GitHub verification receipt), Windows 10/11 v0.2.18 installer, macOS 12+ Apple silicon v0.2.17 (signed with Apple Developer ID, notarized, and stapled). Published SHA-256 checksums on `/download/`.
+- **Platforms & Current Releases**: Linux v0.2.19 (AppImage with signed GitHub verification receipt), Windows 10/11 v0.2.19 installer, macOS 12+ Apple silicon v0.2.17 (signed with Apple Developer ID, notarized, and stapled). Published SHA-256 checksums on `/download/`.
 - **County Record Connectors**: CountyRecords.com index research, configured CourthouseDirect subscription viewing, and TexasFile free-index search plus page-priced PDF acquisition under user-set spending ceilings.
 - **Exact Mineral Math**: Rational fraction arithmetic (`1/3 + 1/3 + 1/3 = 1`) for mineral interests, royalty reservations, Duhig/over-conveyance checks, and net mineral acres (NMA) without floating-point rounding drift.
 - **Local OCR & Bring-Your-Own AI**: Local OCR, exact-fraction math, encrypted project databases, and report assembly run locally on your machine with $0 per-page OCR fees. Automated page-image examination connects to the user's own ChatGPT/Codex or Claude subscription or API key.
@@ -30,5 +30,5 @@ Title-Desk Agent (`https://desktop.title-desk.com/`) connects county-record rese
 
 ## Related Products & Studio
 - [Title-Desk Hosted Web App](https://title-desk.com/): Browser-based per-run and subscription Texas mineral title examination workbooks (no desktop install required; free first upload run up to 150 pages).
-- [The Harness Lab](https://theharnesslab.com/): Parent product studio founded by Spencer Teague (`sales@theharnesslab.com`, `+1-325-763-8701`).
+- [The Harness Lab](https://theharnesslab.com/): Parent product studio founded by Spencer Teague (`sales@theharnesslab.com`, `+1-607-364-7772`).
 - [The Harness Lab Engineering Foundry](https://theharnesslab.dev/): Systems engineering and research publication of The Harness Lab.
