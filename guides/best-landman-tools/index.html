@@ -19,7 +19,7 @@
     <meta name="twitter:image" content="https://desktop.title-desk.com/title-desk-agent-card.jpg">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://titledesk-licensing.theharnesslab.workers.dev; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
     <link rel="icon" type="image/png" sizes="32x32" href="/title-desk-seal-32.png"><link rel="icon" type="image/png" sizes="96x96" href="/title-desk-seal-96.png">
-    <link rel="stylesheet" href="/styles.css?v=0.5.6">
+    <link rel="stylesheet" href="/styles.css?v=0.5.7">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://desktop.title-desk.com/#org","name":"The Harness Lab","url":"https://theharnesslab.com/","email":"sales@theharnesslab.com","telephone":"+1-607-364-7772","founder":{"@type":"Person","name":"Spencer Teague"},"sameAs":["https://theharnesslab.com/","https://theharnesslab.dev/"],"logo":"https://desktop.title-desk.com/harness-lab-lockup.png"},{"@type":"WebSite","@id":"https://desktop.title-desk.com/#site","url":"https://desktop.title-desk.com/","name":"Title-Desk Agent Desktop App","alternateName":"Title-Desk Agent","publisher":{"@id":"https://desktop.title-desk.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://desktop.title-desk.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://desktop.title-desk.com/guides/"},{"@type":"ListItem","position":3,"name":"Best landman tools","item":"https://desktop.title-desk.com/guides/best-landman-tools/"}]},{"@type":"Article","@id":"https://desktop.title-desk.com/guides/best-landman-tools/#page","url":"https://desktop.title-desk.com/guides/best-landman-tools/","name":"Best Landman Tools for Research & Title Work | Title-Desk","description":"Build a practical landman toolkit for county records, OCR, runsheets, exact ownership, maps, curative and client deliverables. Includes a test checklist.","isPartOf":{"@id":"https://desktop.title-desk.com/#site"},"about":{"@id":"https://desktop.title-desk.com/#app"},"dateModified":"2026-10-26","headline":"Best Landman Tools for Research & Title Work | Title-Desk","author":{"@id":"https://desktop.title-desk.com/#org"},"publisher":{"@id":"https://desktop.title-desk.com/#org"},"datePublished":"2026-10-26","mainEntityOfPage":"https://desktop.title-desk.com/guides/best-landman-tools/"}]}</script>
     <link rel="apple-touch-icon" href="/title-desk-seal-apple-touch-180.png">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -34,12 +34,13 @@
       </a>
       <nav aria-label="Primary">
         <a href="/how-it-works/">How it works</a>
-        <a href="/landman-software/">Landman software</a>
-        <a href="/title-runsheet-software/">Runsheets</a>
-        <a href="/roi/">ROI</a>
-        <a href="/texas-mineral-title/">Texas</a>
-        <a href="/security/">Security</a>
-        <a href="/guides/">Guides</a>
+        <a class="nav-more" href="/landman-software/">Landman software</a>
+        <a class="nav-more" href="/title-runsheet-software/">Runsheets</a>
+        <a class="nav-more" href="/roi/">ROI</a>
+        <a class="nav-more" href="/texas-mineral-title/">Texas</a>
+        <a class="nav-more" href="/security/">Security</a>
+        <a class="nav-more" href="/guides/">Guides</a>
+        <a href="/download/">Download</a>
         <a href="/faq/">FAQ</a>
         <a href="/contact/">Contact</a>
         <a class="nav-cta" href="/pricing/">Pricing</a>
@@ -54,17 +55,17 @@
 <article class="article">
 <p class="fine">By The Harness Lab, maker of Title-Desk Agent. Updated October 26, 2026. The tools below serve different parts of the workflow; inclusion is not an endorsement by the named providers or an independent ranking.</p>
 <h2>The toolkit, in assignment order</h2>
-<div class="table-scroll" tabindex="0" role="region" aria-label="Landman toolkit checklist"><table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Landman toolkit checklist"><table class="stack">
 <caption>What each tool must produce, and what to check before moving on.</caption>
-<thead><tr><th scope="col">Stage</th><th scope="col">Tool or resource</th><th scope="col">Output to keep</th><th scope="col">Check</th></tr></thead>
+<thead><tr class="stack-head"><th scope="col">Stage</th><th scope="col">Tool or resource</th><th scope="col">Output to keep</th><th scope="col">Check</th></tr></thead>
 <tbody>
-<tr><th scope="row">Records access</th><td>County clerk resources and a provider with coverage for your county.</td><td>Original instrument images, recording references and a search log.</td><td>County, record series, date range, missing references and access charges.</td></tr>
-<tr><th scope="row">Document reading</th><td>OCR and a viewer; selected AI examination when appropriate.</td><td>Searchable text and proposed facts linked to pages.</td><td>Compare the scan with the reading, especially handwriting, fractions and legal descriptions.</td></tr>
-<tr><th scope="row">Runsheet and chain</th><td>A title workspace such as <a href="/landman-software/">Title-Desk</a>.</td><td>A chronological runsheet, source links and open research questions.</td><td>Every row resolves to an instrument; unresolved gaps remain visible.</td></tr>
-<tr><th scope="row">Ownership</th><td>Exact-fraction calculations and a tract schedule.</td><td>Interests, acreage calculations and supporting citations.</td><td>Reconcile fractions and acreage; review reservations and conveyance meaning.</td></tr>
-<tr><th scope="row">Map context</th><td>Official GIS sources and any client-required mapping software.</td><td>Identified wells, surveys and map references.</td><td>Match identifiers and source dates to the subject tract.</td></tr>
-<tr><th scope="row">Curative and obligations</th><td>An issue log; a land administration system when the scope requires it.</td><td>Exceptions, evidence, owners, next steps and deadlines.</td><td>Assign responsibility and keep unresolved items with the handoff.</td></tr>
-<tr><th scope="row">Client delivery</th><td>The approved workbook template and package builder.</td><td>Reports, cited sources and the required folder structure.</td><td>Open the exported files and review completeness before release.</td></tr>
+<tr><th scope="row">Records access</th><td data-label="Tool or resource">County clerk resources and a provider with coverage for your county.</td><td data-label="Output to keep">Original instrument images, recording references and a search log.</td><td data-label="Check">County, record series, date range, missing references and access charges.</td></tr>
+<tr><th scope="row">Document reading</th><td data-label="Tool or resource">OCR and a viewer; selected AI examination when appropriate.</td><td data-label="Output to keep">Searchable text and proposed facts linked to pages.</td><td data-label="Check">Compare the scan with the reading, especially handwriting, fractions and legal descriptions.</td></tr>
+<tr><th scope="row">Runsheet and chain</th><td data-label="Tool or resource">A title workspace such as <a href="/landman-software/">Title-Desk</a>.</td><td data-label="Output to keep">A chronological runsheet, source links and open research questions.</td><td data-label="Check">Every row resolves to an instrument; unresolved gaps remain visible.</td></tr>
+<tr><th scope="row">Ownership</th><td data-label="Tool or resource">Exact-fraction calculations and a tract schedule.</td><td data-label="Output to keep">Interests, acreage calculations and supporting citations.</td><td data-label="Check">Reconcile fractions and acreage; review reservations and conveyance meaning.</td></tr>
+<tr><th scope="row">Map context</th><td data-label="Tool or resource">Official GIS sources and any client-required mapping software.</td><td data-label="Output to keep">Identified wells, surveys and map references.</td><td data-label="Check">Match identifiers and source dates to the subject tract.</td></tr>
+<tr><th scope="row">Curative and obligations</th><td data-label="Tool or resource">An issue log; a land administration system when the scope requires it.</td><td data-label="Output to keep">Exceptions, evidence, owners, next steps and deadlines.</td><td data-label="Check">Assign responsibility and keep unresolved items with the handoff.</td></tr>
+<tr><th scope="row">Client delivery</th><td data-label="Tool or resource">The approved workbook template and package builder.</td><td data-label="Output to keep">Reports, cited sources and the required folder structure.</td><td data-label="Check">Open the exported files and review completeness before release.</td></tr>
 </tbody></table></div>
 <h2>1. Start with the records coverage</h2>
 <p>Use the county clerk's resources to identify the relevant indexes and record series. The <a href="https://www.texasfile.com/texas-deed-records-directory/">TexasFile county directory</a> provides contacts and links to Texas public-record resources. Compare the required period with the provider's actual coverage before starting.</p>
@@ -133,7 +134,7 @@
           </nav>
         </div>
       </div>
-      <p class="product-disclaimer"><small><strong>Product information:</strong> About an hour to a few hours is a planning estimate, not a completion guarantee. Complex chains, missing records, scan quality, provider coverage, AI limits and professional review can extend the time. Title-Desk assists title research; a qualified landman or attorney must review sources, ownership and curatives before client use. AI and research-provider accounts, charges and coverage are separate from your Title-Desk licence. TexasFile automation is included on every platform (Linux v0.2.19, Windows v0.2.19, macOS v0.2.17). CourthouseDirect subscription viewing is configured in Setup and requires a suitable account; viewed working copies are distinct from original source documents. Features vary by platform and release. Automatic updates require a compatible customer build; versions older than v0.2.4 need a one-time manual installation.</small></p>
+      <p class="product-disclaimer"><small><strong>Product information:</strong> About an hour to a few hours is a planning estimate, not a completion guarantee. Complex chains, missing records, scan quality, provider coverage, AI limits and professional review can extend the time. Title-Desk assists title research; a qualified landman or attorney must review sources, ownership and curatives before client use. AI and research-provider accounts, charges and coverage are separate from your Title-Desk license. TexasFile automation is included on every platform (Linux v0.2.19, Windows v0.2.19, macOS v0.2.17). CourthouseDirect subscription viewing is configured in Setup and requires a suitable account; viewed working copies are distinct from original source documents. Features vary by platform and release. Automatic updates require a compatible customer build; versions older than v0.2.4 need a one-time manual installation.</small></p>
       <div class="footer-legal">
         <span>© 2026 The Harness Lab LLC. All rights reserved.</span>
         <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/manage/">Manage billing</a> · <a href="mailto:sales@theharnesslab.com">sales@theharnesslab.com</a></span>

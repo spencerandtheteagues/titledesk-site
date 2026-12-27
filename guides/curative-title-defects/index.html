@@ -19,7 +19,7 @@
     <meta name="twitter:image" content="https://desktop.title-desk.com/title-desk-agent-card.jpg">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://titledesk-licensing.theharnesslab.workers.dev; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
     <link rel="icon" type="image/png" sizes="32x32" href="/title-desk-seal-32.png"><link rel="icon" type="image/png" sizes="96x96" href="/title-desk-seal-96.png">
-    <link rel="stylesheet" href="/styles.css?v=0.5.6">
+    <link rel="stylesheet" href="/styles.css?v=0.5.7">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://desktop.title-desk.com/#org","name":"The Harness Lab","url":"https://theharnesslab.com/","email":"sales@theharnesslab.com","telephone":"+1-607-364-7772","founder":{"@type":"Person","name":"Spencer Teague"},"sameAs":["https://theharnesslab.com/","https://theharnesslab.dev/"],"logo":"https://desktop.title-desk.com/harness-lab-lockup.png"},{"@type":"WebSite","@id":"https://desktop.title-desk.com/#site","url":"https://desktop.title-desk.com/","name":"Title-Desk Agent Desktop App","alternateName":"Title-Desk Agent","publisher":{"@id":"https://desktop.title-desk.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://desktop.title-desk.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://desktop.title-desk.com/guides/"},{"@type":"ListItem","position":3,"name":"Curative title defects","item":"https://desktop.title-desk.com/guides/curative-title-defects/"}]},{"@type":"WebPage","@id":"https://desktop.title-desk.com/guides/curative-title-defects/#page","url":"https://desktop.title-desk.com/guides/curative-title-defects/","name":"Curative Title Defects: What They Are and How to List Them | Title-Desk","description":"A practical guide to curative in oil and gas title: unreleased liens and leases, probate and heirship gaps, missing releases, over-conveyances and patent gaps — and how to write a curative list a landman can actually work.","isPartOf":{"@id":"https://desktop.title-desk.com/#site"},"about":{"@id":"https://desktop.title-desk.com/#app"},"dateModified":"2026-11-18"},{"@type":"Article","@id":"https://desktop.title-desk.com/guides/curative-title-defects/#article","headline":"Curative Title Defects: What They Are and How to List Them","description":"A practical guide to curative in oil and gas title: unreleased liens and leases, probate and heirship gaps, missing releases, over-conveyances and patent gaps — and how to write a curative list a landman can actually work.","url":"https://desktop.title-desk.com/guides/curative-title-defects/","datePublished":"2026-09-11","dateModified":"2026-10-08","author":{"@type":"Person","name":"Spencer Teague","worksFor":{"@id":"https://desktop.title-desk.com/#org"}},"publisher":{"@id":"https://desktop.title-desk.com/#org"},"image":"https://desktop.title-desk.com/shots/runsheet.png","mainEntityOfPage":"https://desktop.title-desk.com/guides/curative-title-defects/"}]}</script>
     <link rel="apple-touch-icon" href="/title-desk-seal-apple-touch-180.png">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -34,12 +34,13 @@
       </a>
       <nav aria-label="Primary">
         <a href="/how-it-works/">How it works</a>
-        <a href="/landman-software/">Landman software</a>
-        <a href="/title-runsheet-software/">Runsheets</a>
-        <a href="/roi/">ROI</a>
-        <a href="/texas-mineral-title/">Texas</a>
-        <a href="/security/">Security</a>
-        <a href="/guides/">Guides</a>
+        <a class="nav-more" href="/landman-software/">Landman software</a>
+        <a class="nav-more" href="/title-runsheet-software/">Runsheets</a>
+        <a class="nav-more" href="/roi/">ROI</a>
+        <a class="nav-more" href="/texas-mineral-title/">Texas</a>
+        <a class="nav-more" href="/security/">Security</a>
+        <a class="nav-more" href="/guides/">Guides</a>
+        <a href="/download/">Download</a>
         <a href="/faq/">FAQ</a>
         <a href="/contact/">Contact</a>
         <a class="nav-cta" href="/pricing/">Pricing</a>
@@ -52,13 +53,13 @@
         <h1>Curative title defects</h1>
         <p class="lede">A curative list is not a summary of everything odd on the index. It is the set of specific defects, each tied to the instrument that creates it, with the action that resolves it.</p>
         <article class="article">
-<h2>The common defect classes</h2><table><tr><th>Defect</th><th>What it looks like</th><th>Typical cure</th></tr>
-<tr><td>Unreleased deed of trust or vendor's lien on the tract</td><td>A lien instrument in the chain, or filed under the abstract by a chain party, with no release matched to it.</td><td>Obtain or confirm a recordable release or satisfaction.</td></tr>
-<tr><td>Unreleased prior oil and gas lease</td><td>A lease within the lien window, or older with no release of record.</td><td>Confirm expiration or obtain a release.</td></tr>
-<tr><td>Probate gap</td><td>An estate conveying with no probate or determination of heirship of record.</td><td>Probate, heirship determination or affidavit of heirship.</td></tr>
-<tr><td>Marital / community-property confirmation</td><td>The source deed's grantees do not cover every named lessor (a spouse not in title).</td><td>Confirm ownership; obtain a conveyance or ratification.</td></tr>
-<tr><td>Patent-era gap</td><td>No indexed conveyance into the earliest grantee in the chain.</td><td>Further research; affidavit or curative deed as appropriate.</td></tr>
-<tr><td>Over-conveyance</td><td>Interests conveyed out exceed what was owned — an exact excess.</td><td>Correction deed or stipulation of interest.</td></tr></table>
+<h2>The common defect classes</h2><table class="stack"><tr class="stack-head"><th>Defect</th><th>What it looks like</th><th>Typical cure</th></tr>
+<tr><td>Unreleased deed of trust or vendor's lien on the tract</td><td data-label="What it looks like">A lien instrument in the chain, or filed under the abstract by a chain party, with no release matched to it.</td><td data-label="Typical cure">Obtain or confirm a recordable release or satisfaction.</td></tr>
+<tr><td>Unreleased prior oil and gas lease</td><td data-label="What it looks like">A lease within the lien window, or older with no release of record.</td><td data-label="Typical cure">Confirm expiration or obtain a release.</td></tr>
+<tr><td>Probate gap</td><td data-label="What it looks like">An estate conveying with no probate or determination of heirship of record.</td><td data-label="Typical cure">Probate, heirship determination or affidavit of heirship.</td></tr>
+<tr><td>Marital / community-property confirmation</td><td data-label="What it looks like">The source deed's grantees do not cover every named lessor (a spouse not in title).</td><td data-label="Typical cure">Confirm ownership; obtain a conveyance or ratification.</td></tr>
+<tr><td>Patent-era gap</td><td data-label="What it looks like">No indexed conveyance into the earliest grantee in the chain.</td><td data-label="Typical cure">Further research; affidavit or curative deed as appropriate.</td></tr>
+<tr><td>Over-conveyance</td><td data-label="What it looks like">Interests conveyed out exceed what was owned — an exact excess.</td><td data-label="Typical cure">Correction deed or stipulation of interest.</td></tr></table>
 <h2>What not to put on the list</h2><p>Liens the index cannot tie to the subject tract — a chain party's deed of trust on a different parcel in the same survey, or a personal tax lien with no tract — belong in the lien schedule, not on the curative list. Thirty generic "obtain release" lines drown the six that matter.</p>
 <h2>Writing an item</h2><p>Each item names the instrument by citation and date, states the defect in one sentence, and proposes the next step. "Obtain or confirm a recordable release or satisfaction of DT 130/577" is workable; "check liens" is not.</p>
 <h2>In <span class="nw">Title-Desk</span></h2><p>Curative items are generated from the chain and the lien schedule with the instrument and page they came from, grouped so one secured obligation is one item, and the reservation review and lessor coverage are reported alongside. <a href="/mineral-title-research-software/">Mineral title research software.</a></p><p class="fine">Bring your assignment, recorded instruments and client format. Title-Desk brings the research, source pages, runsheet, ownership calculations and report package into one workspace, so you can spend more time examining title and serving your clients. <a href="/download/">Download Title-Desk</a> or <a href="/contact/">talk to Spencer</a>.</p><p><a class="button button-primary" href="/pricing/">See pricing</a> <a class="button button-secondary" href="/contact/">Talk to Spencer</a></p>

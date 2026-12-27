@@ -54,7 +54,9 @@ function statusWithSalesLink(node, message, subject) {
   if (!node) return;
   node.textContent = '';
   node.className = 'status err';
-  node.append(document.createTextNode(message + ' '));
+  // The licensing service often names the sales address itself; say it once, as the link.
+  const text = message.replace(/,? or (write|email) sales@theharnesslab\.com\.?$/i, '.').replace(/\brecognised\b/g, 'recognized');
+  node.append(document.createTextNode(text + ' '));
   const link = document.createElement('a');
   link.href = 'mailto:sales@theharnesslab.com?subject=' + encodeURIComponent(subject);
   link.textContent = 'Email sales@theharnesslab.com';
@@ -393,6 +395,7 @@ function initThanksPage() {
     if (!demo || !demo.activationCode) {
       show({ kicker: 'Enterprise demo', title: 'Your demo details were emailed to you.',
         lede: 'This page could not reload the demo record in this browser, but the activation code and download link are in the email we just sent. Spencer will call you to set the demo up.' });
+      setStatus(status, '', null);
       return;
     }
     show({ kicker: 'Enterprise demo · 14 days', title: 'Thank you, ' + demo.name + '. Your Title-Desk demo is ready.',
@@ -403,6 +406,7 @@ function initThanksPage() {
 
   if (!sessionId) {
     show({ kicker: 'Receipt', title: 'Nothing to show yet.', lede: 'Open this page from the link Stripe sends you after checkout, or from your activation email.' });
+    setStatus(status, '', null);
     return;
   }
 
@@ -472,7 +476,7 @@ function initThanksPage() {
         setStatus(status, 'Verifying your card ($1, refunded immediately)…', 'warn');
         break;
       default:
-        setStatus(status, 'Issuing your licence…', 'warn');
+        setStatus(status, 'Issuing your license…', 'warn');
     }
     if (attempts < 60) {
       window.setTimeout(poll, attempts < 6 ? 2500 : 5000);

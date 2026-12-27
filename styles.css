@@ -1105,22 +1105,18 @@ footer {
 /* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
-@media (max-width: 1080px) {
+@media (max-width: 1360px) {
+  .site-header nav { gap: 2px 4px; }
+}
+@media (max-width: 1240px) {
   .site-header { flex-wrap: wrap; gap: 8px 14px; }
-  .site-header nav {
-    width: 100%;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior-x: contain;
-    scrollbar-width: thin;
-    gap: 6px;
-    padding-bottom: 4px;
-  }
+  .site-header nav { width: 100%; }
+}
+@media (max-width: 1080px) {
   .site-header nav a {
     min-height: 42px;
     min-width: 44px;
-    padding: 8px 12px;
+    padding: 8px 8px;
     flex: 0 0 auto;
   }
 }
@@ -1130,6 +1126,30 @@ footer {
   .readouts { grid-template-columns: repeat(2, 1fr); }
   .stack-row { grid-template-columns: 160px 1fr; }
   .stack-price { grid-column: 2; text-align: left; }
+}
+
+/* A phone shows the pages a buyer needs, with Download and Pricing always in view; the rest are in the footer. */
+@media (max-width: 960px) {
+  .site-header nav a.nav-more:not([aria-current]) { display: none; }
+}
+@media (max-width: 430px) {
+  .site-header nav a.nav-more[aria-current] { display: none; }
+  .site-header nav { gap: 2px; }
+  .site-header nav a { padding: 8px 6px; font-size: 13px; }
+  .site-header nav a.nav-cta { padding: 7px 12px; }
+}
+
+/* On a phone a table row becomes a card, and every cell carries its column's name. */
+@media (max-width: 700px) {
+  .table-scroll table.stack { min-width: 0; }
+  .article table.stack, table.stack, table.stack caption, table.stack thead, table.stack tbody, table.stack tr, table.stack td, table.stack tbody th { display: block; }
+  .article table.stack { overflow-x: visible; }
+  table.stack .stack-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.stack tr:not(.stack-head) { margin: 0 0 12px; padding: 6px 14px 10px; border: 1px solid var(--line); border-radius: 12px; }
+  table.stack td, table.stack tbody th, .article table.stack td, .article table.stack tbody th { padding: 7px 0; border-bottom: 0; }
+  table.stack tr > :first-child { font-weight: 600; }
+  table.stack td[data-label]::before { content: attr(data-label); display: block; margin-bottom: 2px; color: var(--gold); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+  .article table.stack td strong { white-space: normal; }
 }
 
 @media (max-width: 880px) {
