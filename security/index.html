@@ -19,7 +19,7 @@
     <meta name="twitter:image" content="https://desktop.title-desk.com/title-desk-agent-card.jpg">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://titledesk-licensing.theharnesslab.workers.dev; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
     <link rel="icon" type="image/png" sizes="32x32" href="/title-desk-seal-32.png"><link rel="icon" type="image/png" sizes="96x96" href="/title-desk-seal-96.png">
-    <link rel="stylesheet" href="/styles.css?v=0.5.6">
+    <link rel="stylesheet" href="/styles.css?v=0.5.7">
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://desktop.title-desk.com/#org","name":"The Harness Lab","url":"https://theharnesslab.com/","email":"sales@theharnesslab.com","telephone":"+1-607-364-7772","founder":{"@type":"Person","name":"Spencer Teague"},"sameAs":["https://theharnesslab.com/","https://theharnesslab.dev/"],"logo":"https://desktop.title-desk.com/harness-lab-lockup.png"},{"@type":"WebSite","@id":"https://desktop.title-desk.com/#site","url":"https://desktop.title-desk.com/","name":"Title-Desk Agent Desktop App","alternateName":"Title-Desk Agent","publisher":{"@id":"https://desktop.title-desk.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://desktop.title-desk.com/"},{"@type":"ListItem","position":2,"name":"Local by default. Connected services are explicit.","item":"https://desktop.title-desk.com/security/"}]},{"@type":"WebPage","@id":"https://desktop.title-desk.com/security/#page","url":"https://desktop.title-desk.com/security/","name":"Security & Privacy — Local by Default | Title-Desk Agent","description":"What leaves your computer and when: Title-Desk runs OCR, extraction and reports locally, encrypts at rest with AES-256-GCM, treats company Drive as read-only, and keeps an append-only audit log.","isPartOf":{"@id":"https://desktop.title-desk.com/#site"},"about":{"@id":"https://desktop.title-desk.com/#app"},"dateModified":"2026-11-18"}]}</script>
     <link rel="apple-touch-icon" href="/title-desk-seal-apple-touch-180.png">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -34,12 +34,13 @@
       </a>
       <nav aria-label="Primary">
         <a href="/how-it-works/">How it works</a>
-        <a href="/landman-software/">Landman software</a>
-        <a href="/title-runsheet-software/">Runsheets</a>
-        <a href="/roi/">ROI</a>
-        <a href="/texas-mineral-title/">Texas</a>
-        <a href="/security/" aria-current="page">Security</a>
-        <a href="/guides/">Guides</a>
+        <a class="nav-more" href="/landman-software/">Landman software</a>
+        <a class="nav-more" href="/title-runsheet-software/">Runsheets</a>
+        <a class="nav-more" href="/roi/">ROI</a>
+        <a class="nav-more" href="/texas-mineral-title/">Texas</a>
+        <a class="nav-more" href="/security/" aria-current="page">Security</a>
+        <a class="nav-more" href="/guides/">Guides</a>
+        <a href="/download/">Download</a>
         <a href="/faq/">FAQ</a>
         <a href="/contact/">Contact</a>
         <a class="nav-cta" href="/pricing/">Pricing</a>
@@ -47,22 +48,22 @@
     </header>
     <main id="main">
       <div class="wrap">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Security &amp;amp; privacy</span></nav>
-        <div class="section-kicker">Security &amp;amp; privacy</div>
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <span>Security &amp; privacy</span></nav>
+        <div class="section-kicker">Security &amp; privacy</div>
         <h1>Local by default. Connected services are <em>explicit.</em></h1>
         <p class="lede">Title-Desk is a desktop application. Ordinary document processing is local; selected content can leave the computer only when you deliberately use a connected service.</p>
         <article class="article">
 
 <h2>What leaves your computer, and when</h2>
-<table><tr><th>Data</th><th>Leaves your computer?</th></tr>
-<tr><td>Title documents, scans, county records</td><td>No by default — selected content leaves only when you explicitly use a connected service.</td></tr>
-<tr><td>OCR text and extractions</td><td>No by default — OCR runs locally (Tesseract).</td></tr>
-<tr><td>Ownership calculations, runsheets, reports</td><td>No by default — a report leaves only when you explicitly export or upload it.</td></tr>
-<tr><td>Project files and folders</td><td>No by default — selected files leave only when you explicitly send or upload them.</td></tr>
-<tr><td>Licence activation (device fingerprint, licence status)</td><td>Yes — to the licence server only.</td></tr>
-<tr><td>Content you explicitly send to a connected AI</td><td>Yes — to the AI provider you chose.</td></tr>
-<tr><td>Files you sync to a Drive workspace you connected</td><td>Yes — to your own Google Drive.</td></tr>
-<tr><td>Data you send through an approved connector or research source</td><td>Yes — to the HTTPS host you approved.</td></tr></table>
+<table class="stack"><tr class="stack-head"><th>Data</th><th>Leaves your computer?</th></tr>
+<tr><td>Title documents, scans, county records</td><td data-label="Leaves your computer?">No by default — selected content leaves only when you explicitly use a connected service.</td></tr>
+<tr><td>OCR text and extractions</td><td data-label="Leaves your computer?">No by default — OCR runs locally (Tesseract).</td></tr>
+<tr><td>Ownership calculations, runsheets, reports</td><td data-label="Leaves your computer?">No by default — a report leaves only when you explicitly export or upload it.</td></tr>
+<tr><td>Project files and folders</td><td data-label="Leaves your computer?">No by default — selected files leave only when you explicitly send or upload them.</td></tr>
+<tr><td>License activation (device fingerprint, license status)</td><td data-label="Leaves your computer?">Yes — to the license server only.</td></tr>
+<tr><td>Content you explicitly send to a connected AI</td><td data-label="Leaves your computer?">Yes — to the AI provider you chose.</td></tr>
+<tr><td>Files you sync to a Drive workspace you connected</td><td data-label="Leaves your computer?">Yes — to your own Google Drive.</td></tr>
+<tr><td>Data you send through an approved connector or research source</td><td data-label="Leaves your computer?">Yes — to the HTTPS host you approved.</td></tr></table>
 <h2>Company Drive is read-only</h2>
 <p>Both Drive roles use Google's <code>drive.file</code> Picker scope. Application rules and SQLite guardrails refuse company-Drive writes. Personal Drive can receive finished packages when you say so.</p>
 <h2>A model proposes. Code computes.</h2>

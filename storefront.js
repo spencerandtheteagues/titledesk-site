@@ -472,7 +472,7 @@ function initThanksPage() {
         setStatus(status, 'Verifying your card ($1, refunded immediately)…', 'warn');
         break;
       default:
-        setStatus(status, 'Issuing your licence…', 'warn');
+        setStatus(status, 'Issuing your license…', 'warn');
     }
     if (attempts < 60) {
       window.setTimeout(poll, attempts < 6 ? 2500 : 5000);
