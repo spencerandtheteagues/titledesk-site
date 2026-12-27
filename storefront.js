@@ -54,7 +54,9 @@ function statusWithSalesLink(node, message, subject) {
   if (!node) return;
   node.textContent = '';
   node.className = 'status err';
-  node.append(document.createTextNode(message + ' '));
+  // The licensing service often names the sales address itself; say it once, as the link.
+  const text = message.replace(/,? or (write|email) sales@theharnesslab\.com\.?$/i, '.').replace(/\brecognised\b/g, 'recognized');
+  node.append(document.createTextNode(text + ' '));
   const link = document.createElement('a');
   link.href = 'mailto:sales@theharnesslab.com?subject=' + encodeURIComponent(subject);
   link.textContent = 'Email sales@theharnesslab.com';
