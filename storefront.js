@@ -393,6 +393,7 @@ function initThanksPage() {
     if (!demo || !demo.activationCode) {
       show({ kicker: 'Enterprise demo', title: 'Your demo details were emailed to you.',
         lede: 'This page could not reload the demo record in this browser, but the activation code and download link are in the email we just sent. Spencer will call you to set the demo up.' });
+      setStatus(status, '', null);
       return;
     }
     show({ kicker: 'Enterprise demo · 14 days', title: 'Thank you, ' + demo.name + '. Your Title-Desk demo is ready.',
@@ -403,6 +404,7 @@ function initThanksPage() {
 
   if (!sessionId) {
     show({ kicker: 'Receipt', title: 'Nothing to show yet.', lede: 'Open this page from the link Stripe sends you after checkout, or from your activation email.' });
+    setStatus(status, '', null);
     return;
   }
 
